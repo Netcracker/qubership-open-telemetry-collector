@@ -9,6 +9,7 @@ require (
 	github.com/Netcracker/qubership-open-telemetry-collector/exporter/graylogexporter v0.0.0
 	github.com/Netcracker/qubership-open-telemetry-collector/exporter/logtcpexporter v0.0.0
 	github.com/Netcracker/qubership-open-telemetry-collector/receiver/sentryreceiver v0.0.0
+	github.com/Netcracker/qubership-profiler-agent/apps/gateway v0.0.0-20261214133502-a6f1be92a4c0
 	github.com/open-telemetry/opentelemetry-collector-contrib/connector/spanmetricsconnector v0.163.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusexporter v0.163.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusremotewriteexporter v0.163.0
@@ -32,6 +33,7 @@ require (
 	go.opentelemetry.io/collector/connector v0.163.0
 	go.opentelemetry.io/collector/exporter v1.69.0
 	go.opentelemetry.io/collector/exporter/debugexporter v0.163.0
+	go.opentelemetry.io/collector/exporter/nopexporter v0.163.0
 	go.opentelemetry.io/collector/exporter/otlpexporter v0.163.0
 	go.opentelemetry.io/collector/exporter/otlphttpexporter v0.163.0
 	go.opentelemetry.io/collector/extension v1.69.0
@@ -39,6 +41,7 @@ require (
 	go.opentelemetry.io/collector/otelcol v0.163.0
 	go.opentelemetry.io/collector/processor v1.69.0
 	go.opentelemetry.io/collector/processor/batchprocessor v0.163.0
+	go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.163.0
 	go.opentelemetry.io/collector/receiver v1.69.0
 	go.opentelemetry.io/collector/receiver/otlpreceiver v0.163.0
 	go.opentelemetry.io/collector/service v0.163.0
@@ -58,6 +61,7 @@ require (
 	github.com/Microsoft/go-winio v0.6.3 // indirect
 	github.com/Netcracker/qubership-open-telemetry-collector/common/graylog v0.0.0-20260910094958-009f09766d60 // indirect
 	github.com/Netcracker/qubership-open-telemetry-collector/utils v0.0.0-20260910094958-009f09766d60 // indirect
+	github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0 // indirect
 	github.com/alecthomas/participle/v2 v2.1.4 // indirect
 	github.com/alecthomas/units v0.0.0-20240927000941-0f3dac36c52b // indirect
 	github.com/antchfx/xmlquery v1.5.1 // indirect
@@ -90,6 +94,7 @@ require (
 	github.com/expr-lang/expr v1.17.8 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/foxboron/go-tpm-keyfiles v0.0.0-20260902202739-8c9c2d1005f4 // indirect
+	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/fxamacker/cbor/v2 v2.9.2 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -303,6 +308,8 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0 => github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0-20261214133502-a6f1be92a4c0
 
 replace github.com/Netcracker/qubership-open-telemetry-collector/connector/sentrymetricsconnector => ../connector/sentrymetricsconnector
 

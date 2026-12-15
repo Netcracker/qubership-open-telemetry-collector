@@ -30,6 +30,10 @@ github.com/Microsoft/go-winio v0.6.3 h1:M/52tsoyTfwaxajLnXZm7PqkbMGRH8iSWP+8fcg9
 github.com/Microsoft/go-winio v0.6.3/go.mod h1:ma0QpxizD4fyyzJ1C7MIblymTD2Nxz5Mho/3CepwIZg=
 github.com/Netcracker/qubership-open-telemetry-collector/utils v0.0.0-20260910094958-009f09766d60 h1:RBKDbyz14kRxhw3H2ucsMZfeS1WKy8s5lWxxcOCuJhA=
 github.com/Netcracker/qubership-open-telemetry-collector/utils v0.0.0-20260910094958-009f09766d60/go.mod h1:8prUuZcLidFC2mKsZPqIiaSK65WWZEda7aQxPNq7Dn4=
+github.com/Netcracker/qubership-profiler-agent/apps/gateway v0.0.0-20261214133502-a6f1be92a4c0 h1:TamEHsnZ4zK5C/rDpB2en985PU+UuNSpT3L1l9OD5gE=
+github.com/Netcracker/qubership-profiler-agent/apps/gateway v0.0.0-20261214133502-a6f1be92a4c0/go.mod h1:d2Ek2YnnZm8ZoWdcFet1GRyXB6nq+ebEcHnjaTTDQQ8=
+github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0-20261214133502-a6f1be92a4c0 h1:oIFp9lhGaoBuUs5DZiwK6Esm01aX1LBCC1xetptZTlQ=
+github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0-20261214133502-a6f1be92a4c0/go.mod h1:mp3/vxdbbRnv2rX4iXNdSNiunGjPw7vtVL1jl36ARto=
 github.com/alecthomas/assert/v2 v2.11.0 h1:2Q9r3ki8+JYXvGsDyBXwH3LcJ+WK5D0gc5E8vS6K3D0=
 github.com/alecthomas/assert/v2 v2.11.0/go.mod h1:Bze95FyfUr7x34QZrjL+XP+0qgp/zg8yS+TtBj1WA3k=
 github.com/alecthomas/participle/v2 v2.1.4 h1:W/H79S8Sat/krZ3el6sQMvMaahJ+XcM9WSI2naI7w2U=
@@ -649,6 +653,8 @@ go.opentelemetry.io/collector/exporter/exporterhelper/xexporterhelper v0.163.0 h
 go.opentelemetry.io/collector/exporter/exporterhelper/xexporterhelper v0.163.0/go.mod h1:um4ArRlMBPmI+fknbug/UJ235kG623uWHxZVqjKSOso=
 go.opentelemetry.io/collector/exporter/exportertest v0.163.0 h1:5hBAUbW3V3KBQj/85L7CixmH9TLbdCRkPHl9yN2euEM=
 go.opentelemetry.io/collector/exporter/exportertest v0.163.0/go.mod h1:s52VuDhIk8SYIgh3gaRvwJJjRVuQax07tyLAkulFi+I=
+go.opentelemetry.io/collector/exporter/nopexporter v0.163.0 h1:I90/kLSC4egDcbUg2VgtpBiv+dVf17uvQ88pBY4zdFA=
+go.opentelemetry.io/collector/exporter/nopexporter v0.163.0/go.mod h1:t2Q7h4jqwNSZaIfQvR5alDA1axN0K7Bns7aEfHHyW5E=
 go.opentelemetry.io/collector/exporter/otlpexporter v0.163.0 h1:BMB2qzPUEqd70muQnOoh0rgzJLVK/RHE7g30B4auVFI=
 go.opentelemetry.io/collector/exporter/otlpexporter v0.163.0/go.mod h1:NpCPZ15WkwSknI4RyiAuB5GCMAky8vvDWH0s82CdTA8=
 go.opentelemetry.io/collector/exporter/otlphttpexporter v0.163.0 h1:zQbItJTYUadUHQpoifByiTMKspGFLJTvTMKURZRPOkg=
@@ -711,6 +717,8 @@ go.opentelemetry.io/collector/processor v1.69.0 h1:eYsi/RL67cfThLgjq8Tc4veEPMAcV
 go.opentelemetry.io/collector/processor v1.69.0/go.mod h1:nUo9fX3auCiyCk3PQMHuCXZpz+f33sBgiiMSioorAeE=
 go.opentelemetry.io/collector/processor/batchprocessor v0.163.0 h1:Wfd3UiHsCyQsKER0etlHc1Gyljfr52mNTz13jgAXXbY=
 go.opentelemetry.io/collector/processor/batchprocessor v0.163.0/go.mod h1:Ecubq7EiloDgE7zsai8cTkcoOmTICEpDgRo5gICYsUI=
+go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.163.0 h1:IzGh6NGxvb6R+SpvZkN6fKtpd5T3hl9todq2jBLc6Us=
+go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.163.0/go.mod h1:RmsD9RZ/rTJR1t13Tm2EJkCquRozsEUdkNCVLK01dpc=
 go.opentelemetry.io/collector/processor/processorhelper v0.163.0 h1:W6D+3NmdrJgIP0t8SOepWmjSn1lN/rPl+v+TckiYhXg=
 go.opentelemetry.io/collector/processor/processorhelper v0.163.0/go.mod h1:LpQ1jhFRwADciY2O/qTWYg0uvUyIwM5Tj+ielpIpgFs=
 go.opentelemetry.io/collector/processor/processorhelper/xprocessorhelper v0.163.0 h1:d4/E+1BiFWu75vQq9wu195hJX6NK+8yFQ49i9WRK31o=
