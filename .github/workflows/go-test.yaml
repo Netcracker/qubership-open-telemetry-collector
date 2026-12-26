@@ -1,6 +1,7 @@
 name: Go test with Sonar
 on:
-  push: {}
+  push:
+    branches: [main]
   pull_request:
     types: [ opened, synchronize, reopened ]
 
@@ -95,7 +96,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: tools/go.mod
           cache-dependency-path: |
@@ -119,7 +120,7 @@ jobs:
     needs: prepare
     if: github.event_name != 'pull_request' || !github.event.pull_request.head.repo.fork
     name: Build and test with coverage
-    uses: Netcracker/qubership-core-infra/.github/workflows/generic-go-build.yaml@91f0316488bc6ab88d060261caa1ebddd6706094 # v2.7.0
+    uses: Netcracker/qubership-core-infra/.github/workflows/generic-go-build.yaml@157d443de53494087aa5a8a6b4dac6163191c37e # v2.9.0
     with:
       sonar-project-key: ${{ needs.prepare.outputs.sonar-project-key }}
       go-module-configs: >-
@@ -167,7 +168,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: tools/go.mod
           cache-dependency-path: |
