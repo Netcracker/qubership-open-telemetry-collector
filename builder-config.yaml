@@ -10,6 +10,7 @@ connectors:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/connector/spanmetricsconnector v0.163.0
 
 exporters:
+  - gomod: go.opentelemetry.io/collector/exporter/nopexporter v0.163.0
   - gomod: github.com/Netcracker/qubership-open-telemetry-collector/exporter/graylogexporter v0.0.0
   - gomod: github.com/Netcracker/qubership-open-telemetry-collector/exporter/logtcpexporter v0.0.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusexporter v0.163.0
@@ -19,11 +20,16 @@ exporters:
   - gomod: go.opentelemetry.io/collector/exporter/otlphttpexporter v0.163.0
 
 extensions:
+  - gomod: github.com/Netcracker/qubership-profiler-agent/apps/gateway v0.0.0-20261214133502-a6f1be92a4c0
+    import: github.com/Netcracker/qubership-profiler-agent/apps/gateway/extension/profilerdumps
+  - gomod: github.com/Netcracker/qubership-profiler-agent/apps/gateway v0.0.0-20261214133502-a6f1be92a4c0
+    import: github.com/Netcracker/qubership-profiler-agent/apps/gateway/extension/profilertcp
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckextension v0.163.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/pprofextension v0.163.0
   - gomod: go.opentelemetry.io/collector/extension/memorylimiterextension v0.163.0
 
 processors:
+  - gomod: go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.163.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/filterprocessor v0.163.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/logdedupprocessor v0.163.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor v0.163.0
@@ -46,6 +52,8 @@ receivers:
   - gomod: go.opentelemetry.io/collector/receiver/otlpreceiver v0.163.0
 
 replaces:
+  # The pinned gateway commit declares libs/wire v0.0.0 with a local replace.
+  - github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0 => github.com/Netcracker/qubership-profiler-agent/libs/wire v0.0.0-20261214133502-a6f1be92a4c0
   - github.com/Netcracker/qubership-open-telemetry-collector/connector/sentrymetricsconnector => ../connector/sentrymetricsconnector
   - github.com/Netcracker/qubership-open-telemetry-collector/exporter/graylogexporter => ../exporter/graylogexporter
   - github.com/Netcracker/qubership-open-telemetry-collector/exporter/logtcpexporter => ../exporter/logtcpexporter
